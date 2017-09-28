@@ -1,1 +1,1 @@
-lp_ak=tanvo20176;
+lp_ak=tanvo2017;
