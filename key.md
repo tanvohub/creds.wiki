@@ -1,1 +1,1 @@
-langpro_access_key=tanvo201;
+lp_ak=tanvo2017;
