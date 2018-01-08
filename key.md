@@ -1,1 +1,1 @@
-lp_ak=VJYV56BteaWKZcACbPCHefu9W25Doiug;
+lp_ak=tanvo2018;
